@@ -1,5 +1,7 @@
 # RTL Digital Design
 
+![RTL Digital Design diagram](docs/images/example-flow.svg)
+
 **Verilog and digital verification**
 
 Part of [Charan's completed-project portfolio](https://github.com/charanbharadwaj1303). The earlier project summary identifies Verilog and testbenches as this collection's focus.
@@ -25,3 +27,5 @@ vvp counter_sim
 ```
 
 The testbench checks reset priority, enabled counting, hold, and overflow. No FPGA synthesis, timing closure, resource utilisation, board testing, or historical simulation results are claimed.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
